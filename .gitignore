@@ -1,0 +1,15 @@
+# senhas e dados locais (o caderno e o progresso ficam fora desta pasta)
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# relatórios completos das provas (grandes; o resumo fica em TREINAMENTO.md)
+avaliacao/resultados/

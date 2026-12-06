@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "alfabeto",
+    "titulo": "Alfabeto cirílico e seus sons",
+    "nivel": "A1",
+    "ordem": 1,
+    "requer": [],
+    "resumo": "O russo usa o alfabeto cirílico, com 33 letras. Algumas são iguais às nossas, outras são 'falsas amigas' (parecem latinas, mas têm outro som) e outras são novas.",
+    "explicacao": "Iguais ao português na forma e no som: А (a), К (k), М (m), О (o), Т (t). Falsas amigas: В = v, Е = ie (como em 'ieti'), Ё = io, Н = n, Р = r (como o r de 'caro', nunca o 'rr' de 'carro'), С = s, У = u, Х = kh (som de garganta, parecido com o 'rr' carioca de 'carro'). Letras novas: Б = b, Г = g (sempre como em 'gato'), Д = d (sempre como em 'dado'), Ж = j (como em 'já'), З = z, И = i, Й = i curto (como o i de 'pai'), Л = l, П = p, Ф = f, Ц = ts (como em 'tsunami'), Ч = tch (como em 'tchau'), Ш = ch (como em 'chá'), Щ = um 'ch' longo e mais chiado, Ы = vogal sem equivalente em português (diga 'i' com a língua puxada para trás), Э = é, Ю = iu, Я = ia. Dois sinais não têm som próprio: Ь (sinal brando) amolece a consoante anterior, e Ъ (sinal duro) separa a consoante da vogal seguinte.",
+    "pontos_chave": [
+      "33 letras: 10 vogais, 21 consoantes e 2 sinais (Ь e Ъ).",
+      "Falsas amigas: В=v, Н=n, Р=r, С=s, У=u, Х=kh. Treine estas primeiro.",
+      "Е, Ё, Ю, Я começam com um 'i' rápido: ie, io, iu, ia.",
+      "Ь não é letra de som: ele amolece a consoante anterior (мать, день)."
+    ],
+    "erros_comuns": [
+      "Ler Р como 'p' e Н como 'h': ресторан se lê 'restoran', não 'pectopah'.",
+      "Ler В como 'b': вода é 'vada', não 'boda'.",
+      "Confundir Ш (ch de chá) com Щ (ch longo e chiado) e Ч (tch).",
+      "Ler Ы como um 'i' comum: мы (nós) e ми soam diferentes."
+    ],
+    "exemplos": [
+      {
+        "ru": "мама",
+        "pt": "mamãe"
+      },
+      {
+        "ru": "кот",
+        "pt": "gato"
+      },
+      {
+        "ru": "ресторан",
+        "pt": "restaurante"
+      },
+      {
+        "ru": "Россия",
+        "pt": "Rússia"
+      },
+      {
+        "ru": "спасибо",
+        "pt": "obrigado"
+      }
+    ],
+    "gatilhos": [
+      "alfabeto",
+      "cirilic*",
+      "letra*"
+    ]
+  },
+  {
+    "id": "pronuncia",
+    "titulo": "Acento tônico e redução das vogais",
+    "nivel": "A1",
+    "ordem": 2,
+    "requer": [
+      "alfabeto"
+    ],
+    "resumo": "Cada palavra russa tem uma sílaba tônica, e ela muda o som das outras vogais: o О sem acento soa como 'a', e Е/Я sem acento soam perto de 'i'.",
+    "explicacao": "Nos textos normais o acento não é escrito (só em livros didáticos, com um tracinho: молоко́). A sílaba tônica é forte e longa; as outras vogais ficam fracas (redução). О átono soa 'a': молоко se diz 'malakó', хорошо se diz 'kharashó'. Е e Я átonos soam perto de 'i': сестра se diz 'sistrá', язык se diz 'iizýk'. O acento pode mudar de lugar entre formas da mesma palavra (рука́ → ру́ку), por isso se aprende junto com cada palavra. Consoantes sonoras no fim da palavra ficam surdas: хлеб = 'khlep', город = 'górat', друг = 'druk', муж = 'much'. Nas terminações -ого/-его o Г soa como 'v': его = 'iivó', нового = 'nóvava'.",
+    "pontos_chave": [
+      "О átono soa 'a': молоко = malakó.",
+      "Е e Я átonos soam como um 'i' fraco: сестра = sistrá.",
+      "Consoante sonora no fim da palavra ensurdece: б→p, в→f, г→k, д→t, ж→ch, з→s.",
+      "Em -ого/-его o Г soa 'v': его = iivó, сегодня = sivódnia.",
+      "Não há regra simples para a sílaba tônica: aprenda o acento junto com a palavra."
+    ],
+    "erros_comuns": [
+      "Ler todo О como 'o': 'molokó' em vez de 'malakó'.",
+      "Pronunciar ти/ди como 'tchi/dji' (hábito do português do Brasil): дети é 'dieti', não 'djetchi'.",
+      "Acrescentar um 'i' depois da consoante final: клуб é 'klup', não 'klúbi'.",
+      "Pronunciar o Г de его como 'g'."
+    ],
+    "exemplos": [
+      {
+        "ru": "молоко",
+        "pt": "leite (diz-se 'malakó')"
+      },
+      {
+        "ru": "хорошо",
+        "pt": "bem (diz-se 'kharashó')"
+      },
+      {
+        "ru": "хлеб",
+        "pt": "pão (diz-se 'khlep')"
+      },
+      {
+        "ru": "город",
+        "pt": "cidade (diz-se 'górat')"
+      },
+      {
+        "ru": "сегодня",
+        "pt": "hoje (diz-se 'sivódnia')"
+      }
+    ],
+    "gatilhos": [
+      "pronunc*",
+      "acento",
+      "tonic*",
+      "silaba*",
+      "som",
+      "sons",
+      "soa",
+      "se le",
+      "reducao"
+    ]
+  },
+  {
+    "id": "cumprimentos",
+    "titulo": "Cumprimentos e apresentações",
+    "nivel": "A1",
+    "ordem": 3,
+    "requer": [
+      "alfabeto"
+    ],
+    "resumo": "Como cumprimentar, perguntar como a pessoa está, dizer o nome e se despedir, nas formas formal e informal.",
+    "explicacao": "Cumprimentar: Здравствуйте (formal ou para várias pessoas; o primeiro В não se pronuncia: 'zdrástvuitie') e Привет (informal, 'oi'). Perguntar como vai: Как дела? (informal) ou Как у вас дела? (formal). Responder: Хорошо, спасибо! / Нормально / Отлично! / Так себе (mais ou menos), e devolver com А у тебя? / А у вас?. Nome: Как тебя зовут? (informal) / Как вас зовут? (formal), e a resposta Меня зовут Анна (literalmente 'me chamam Anna'). Prazer: Очень приятно!. Despedir-se: До свидания (formal), Пока (informal), До завтра (até amanhã). Agradecer: Спасибо!, e a resposta Пожалуйста (que também significa 'por favor'). Pedir desculpa: Извините (formal) / Извини (informal).",
+    "pontos_chave": [
+      "Здравствуйте = formal; Привет = informal.",
+      "Меня зовут... = me chamo... (literalmente 'me chamam').",
+      "Пожалуйста = por favor e também 'de nada'.",
+      "До свидания = formal; Пока = informal.",
+      "O nome de uma pessoa se diz com зовут e a pessoa no acusativo: Меня зовут Анна, Как тебя зовут?, Как зовут твою сестру? называться é para coisas e lugares: Как называется этот фильм?"
+    ],
+    "erros_comuns": [
+      "Dizer 'Я зовут...' em vez de 'Меня зовут...'.",
+      "Usar Привет ou Пока com desconhecidos, chefes ou pessoas mais velhas.",
+      "Pronunciar o primeiro В de здравствуйте.",
+      "'Я называюсь Анна' está errado; o certo é Меня зовут Анна."
+    ],
+    "exemplos": [
+      {
+        "ru": "Привет! Как дела?",
+        "pt": "Oi! Como vai?"
+      },
+      {
+        "ru": "Хорошо, спасибо! А у тебя?",
+        "pt": "Bem, obrigado! E você?"
+      },
+      {
+        "ru": "Здравствуйте! Меня зовут Анна.",
+        "pt": "Olá! Meu nome é Anna."
+      },
+      {
+        "ru": "Очень приятно!",
+        "pt": "Muito prazer!"
+      },
+      {
+        "ru": "Пока! До завтра!",
+        "pt": "Tchau! Até amanhã!"
+      }
+    ],
+    "gatilhos": [
+      "cumpriment*",
+      "ola",
+      "tchau",
+      "despedi*",
+      "apresent*",
+      "meu nome",
+      "me chamo",
+      "obrigad*",
+      "привет",
+      "здравствуйте",
+      "как дела",
+      "меня зовут",
+      "до свидания",
+      "пока",
+      "спасибо",
+      "пожалуйста"
+    ]
+  },
+  {
+    "id": "frases_basicas",
+    "titulo": "Frases simples: sem artigos e sem o verbo 'ser' no presente",
+    "nivel": "A1",
+    "ordem": 4,
+    "requer": [
+      "cumprimentos"
+    ],
+    "resumo": "Em russo não existem artigos (o, a, um, uma), e o verbo 'ser/estar' desaparece no presente: Я студент = Eu (sou) estudante.",
+    "explicacao": "Não há artigos: книга pode ser 'o livro' ou 'um livro'; o contexto decide. O verbo быть (ser/estar) não aparece no presente: Я студент (eu sou estudante), Мама дома (mamãe está em casa). Quando sujeito e predicado são dois substantivos, a escrita costuma usar um travessão no lugar do 'é': Москва — столица России. Это significa 'isto é / isso é': Это книга. Perguntas de sim ou não usam a mesma ordem da afirmação; só a entonação sobe na palavra perguntada: Это кот? Negação: не antes da palavra negada (Это не кот). Respostas: да (sim) e нет (não). No passado e no futuro o verbo быть volta: Я был дома (eu estava em casa), Я буду дома (estarei em casa).",
+    "pontos_chave": [
+      "Sem artigos: книга = o livro / um livro.",
+      "Sem 'ser/estar' no presente: Я студент, Мама дома.",
+      "Это = isto é / isso é.",
+      "Pergunta sim/não: mesma ordem, só muda a entonação.",
+      "не nega a palavra seguinte; нет = 'não' como resposta (e 'não há')."
+    ],
+    "erros_comuns": [
+      "Traduzir o 'é' com есть: 'Я есть студент' está errado; diga Я студент.",
+      "Usar нет como negação do verbo: 'Я нет студент' está errado; diga Я не студент.",
+      "Procurar uma palavra para 'o/um'."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я студент.",
+        "pt": "Eu sou estudante."
+      },
+      {
+        "ru": "Это книга.",
+        "pt": "Isto é um livro."
+      },
+      {
+        "ru": "Это не кот, это собака.",
+        "pt": "Isto não é um gato, é um cachorro."
+      },
+      {
+        "ru": "Мама дома?",
+        "pt": "A mamãe está em casa?"
+      },
+      {
+        "ru": "Москва — большой город.",
+        "pt": "Moscou é uma cidade grande."
+      }
+    ],
+    "gatilhos": [
+      "artigo*",
+      "verbo ser",
+      "verbo estar",
+      "verbo 'ser'",
+      "verbo \"ser\"",
+      "eu sou",
+      "есть"
+    ]
+  },
+  {
+    "id": "perguntas",
+    "titulo": "Perguntas: кто, что, где, куда, когда, почему...",
+    "nivel": "A1",
+    "requer": [
+      "frases_basicas"
+    ],
+    "resumo": "As palavras interrogativas do russo e as perguntas de sim ou não, feitas só com a entonação.",
+    "explicacao": "Em russo, a pergunta de sim ou não tem a mesma ordem de palavras da afirmação; só a entonação muda (a voz sobe na palavra que está sendo perguntada): Ты студент? Nas outras perguntas, a palavra interrogativa vem no começo: кто (quem), что (o quê), где (onde), куда (para onde), откуда (de onde), когда (quando), почему (por quê), зачем (para quê), как (como), сколько (quanto), какой (qual, que tipo de). Não existe verbo auxiliar nem inversão.",
+    "pontos_chave": [
+      "Sim ou não: a mesma ordem da afirmação, só a entonação muda: Ты говоришь по-русски?",
+      "где = onde (lugar parado); куда = para onde (direção); откуда = de onde (origem).",
+      "кто e что também declinam: кого, кому, кем, о ком; чего, чему, чем, о чём.",
+      "сколько + genitivo: Сколько стоит кофе? Сколько тебе лет?",
+      "как = como (Как дела?); какой = qual, que tipo de (Какой это город?).",
+      "'Fazer uma pergunta' é задать вопрос (perfectivo) ou задавать вопрос (imperfectivo): Я хочу задать вопрос. Com вопрос não se usa делать/сделать.",
+      "Na pergunta o sujeito costuma vir depois do verbo, mas o verbo continua concordando com ele: Сколько стоит этот хлеб? / Сколько стоят эти яблоки? Где лежит ключ? / Где лежат ключи?"
+    ],
+    "erros_comuns": [
+      "Usar где com verbo de movimento: 'Где ты идёшь?' está errado; o certo é Куда ты идёшь?",
+      "Pôr o verbo 'ser' na pergunta: 'o que é isso?' = Что это? (sem verbo).",
+      "Confundir как e какой: Как тебя зовут? (como), mas Какой твой любимый фильм? (qual).",
+      "'Я хочу сделать вопрос' está errado; o certo é Я хочу задать вопрос.",
+      "'Сколько стоит эти яблоки?' está errado: o sujeito (эти яблоки) está no plural → Сколько стоят эти яблоки?"
+    ],
+    "exemplos": [
+      {
+        "ru": "Кто это?",
+        "pt": "Quem é?"
+      },
+      {
+        "ru": "Что это?",
+        "pt": "O que é isso?"
+      },
+      {
+        "ru": "Где ты живёшь?",
+        "pt": "Onde você mora?"
+      },
+      {
+        "ru": "Куда ты идёшь?",
+        "pt": "Para onde você está indo?"
+      },
+      {
+        "ru": "Почему ты учишь русский язык?",
+        "pt": "Por que você estuda russo?"
+      }
+    ],
+    "gatilhos": [
+      "pergunta*",
+      "interrogativ*",
+      "кто",
+      "что",
+      "где",
+      "куда",
+      "откуда",
+      "когда",
+      "почему",
+      "зачем",
+      "fazer uma pergunta",
+      "задать",
+      "вопрос",
+      "стоят",
+      "quanto custam"
+    ],
+    "ordem": 5
+  },
+  {
+    "id": "pronomes",
+    "titulo": "Pronomes pessoais, possessivos e ты × вы",
+    "nivel": "A1",
+    "ordem": 6,
+    "requer": [
+      "frases_basicas"
+    ],
+    "resumo": "я, ты, он, она, оно, мы, вы, они. ты é informal; вы é formal (uma pessoa) ou plural. Os possessivos concordam com a coisa possuída.",
+    "explicacao": "Pronomes: я (eu), ты (você, informal), он (ele), она (ela), оно (pronome para palavras neutras), мы (nós), вы (vocês; ou 'o senhor/a senhora' quando formal), они (eles/elas). ты é para amigos, família, crianças e colegas próximos; вы é para desconhecidos, pessoas mais velhas, chefes, e sempre para mais de uma pessoa. он/она/оно também substituem coisas, conforme o gênero gramatical: стол (mesa, masc.) → он; книга (livro, fem.) → она; окно (janela, neutro) → оно. Possessivos: мой/моя/моё/мои (meu), твой/твоя/твоё/твои (seu, informal), наш/наша/наше/наши (nosso), ваш/ваша/ваше/ваши (seu formal / de vocês). Eles concordam com a coisa possuída: мой дом, моя книга, моё окно, мои книги. Já его (dele), её (dela) e их (deles) nunca mudam: его книга, его дом.",
+    "pontos_chave": [
+      "вы = formal ou plural; ты = informal e singular.",
+      "он/она/оно seguem o gênero gramatical, inclusive para coisas.",
+      "мой/моя/моё/мои concordam com o que é possuído, não com o dono.",
+      "его, её, их não mudam.",
+      "'Que' ligando duas frases (o livro que eu leio, o amigo que mora em Moscou) é который, que vem depois de uma vírgula. Ele concorda em gênero e número com a palavra a que se refere, mas o caso vem da função dele na segunda frase: Это книга, которая лежит на столе (ela está na mesa: nominativo); Это книга, которую я читаю (eu leio o livro: acusativo); Это мой друг, который живёт в Москве; Это письмо, которое я пишу маме; Это мои друзья, которые живут в Бразилии.",
+      "свой (своя, своё, свои) quer dizer 'o seu, o próprio' e se usa quando o dono é o sujeito da frase: Он любит свою работу (ele ama o próprio trabalho). Com его/её, o dono é outra pessoa: Он любит его работу (o trabalho de outro homem). Com я e ты dá para usar мой/твой ou свой: Я люблю свою (мою) маму. свой declina como мой: свой друг, своего друга, свою книгу, со своей сестрой.",
+      "Depois de preposição, он, она e они ganham н-: у него, к нему, с ним, о нём, для неё, с ней, без них. Os possessivos его, её e их não mudam: у его брата, с её мамой."
+    ],
+    "erros_comuns": [
+      "Usar ты com desconhecidos ou com o chefe.",
+      "Chamar um livro de 'ele': книга é feminina, então é она.",
+      "Fazer o possessivo concordar com o dono: 'мой книга' está errado; o certo é моя книга.",
+      "'Это книга, который я читаю' está errado: книга é feminino e é o objeto de читаю (acusativo) → Это книга, которую я читаю.",
+      "'Я видел свой друг' está errado: друг é objeto e é uma pessoa, então vai para o acusativo animado → Я видел своего друга.",
+      "'Я спросил у его' está errado: depois de preposição → у него."
+    ],
+    "exemplos": [
+      {
+        "ru": "Это мой брат. Он врач.",
+        "pt": "Este é meu irmão. Ele é médico."
+      },
+      {
+        "ru": "Где книга? Она на столе.",
+        "pt": "Onde está o livro? Está na mesa."
+      },
+      {
+        "ru": "Вы говорите по-русски?",
+        "pt": "O senhor fala russo? / Vocês falam russo?"
+      },
+      {
+        "ru": "Это моя сестра, а это её муж.",
+        "pt": "Esta é minha irmã, e este é o marido dela."
+      },
+      {
+        "ru": "Это письмо, которое я пишу маме.",
+        "pt": "Esta é a carta que eu estou escrevendo para a mamãe."
+      },
+      {
+        "ru": "Она часто звонит своей маме.",
+        "pt": "Ela liga muito para a mãe (dela)."
+      }
+    ],
+    "gatilhos": [
+      "pronome*",
+      "possessiv*",
+      "formal",
+      "informal",
+      "ты",
+      "вы",
+      "мой",
+      "твой",
+      "его",
+      "её",
+      "который",
+      "которая",
+      "которую",
+      "которое",
+      "которые",
+      "relativo",
+      "pronome relativo",
+      "свой",
+      "своя",
+      "своё",
+      "свои",
+      "свою",
+      "своего",
+      "próprio",
+      "própria"
+    ]
+  },
+  {
+    "id": "genero",
+    "titulo": "Gênero dos substantivos",
+    "nivel": "A1",
+    "ordem": 7,
+    "requer": [
+      "frases_basicas"
+    ],
+    "resumo": "Todo substantivo é masculino, feminino ou neutro, e quase sempre dá para saber pela última letra.",
+    "explicacao": "Masculino: termina em consoante ou em -й (стол, дом, музей). Feminino: termina em -а ou -я (мама, книга, неделя). Neutro: termina em -о ou -е (окно, море, письмо); as palavras em -мя também são neutras (имя, время). Terminação em -ь pode ser masculina ou feminina e precisa ser decorada: день, словарь, учитель são masculinos; ночь, мать, дверь, тетрадь são femininos; toda palavra em -ость é feminina (радость, новость). Exceção natural: palavras em -а/-я que designam homens são masculinas (папа, дедушка, мужчина, дядя). O gênero do português não vale: 'o carro' é машина (fem.), 'a mesa' é стол (masc.), 'o leite' é молоко (neutro). O gênero importa porque adjetivos, possessivos e o verbo no passado concordam com ele.",
+    "pontos_chave": [
+      "Consoante ou -й → masculino; -а/-я → feminino; -о/-е → neutro.",
+      "-ь: decorar (день masc., ночь fem.); -ость é sempre feminino.",
+      "папа, дедушка, мужчина, дядя são masculinos apesar do -а/-я.",
+      "-мя é neutro: имя, время.",
+      "кофе é masculino, apesar do -е: мой кофе, чёрный кофе."
+    ],
+    "erros_comuns": [
+      "Copiar o gênero do português: 'мой машина' está errado (машина é fem.: моя машина).",
+      "Achar que toda palavra em -а é feminina: папа é masculino (мой папа).",
+      "Tratar время como feminino: é neutro (моё время).",
+      "Tratar кофе como neutro ('моё кофе'): na norma é masculino (мой кофе)."
+    ],
+    "exemplos": [
+      {
+        "ru": "Это мой дом.",
+        "pt": "Esta é minha casa."
+      },
+      {
+        "ru": "Это моя машина.",
+        "pt": "Este é meu carro."
+      },
+      {
+        "ru": "Это моё письмо.",
+        "pt": "Esta é minha carta."
+      },
+      {
+        "ru": "Мой папа дома.",
+        "pt": "Meu pai está em casa."
+      }
+    ],
+    "gatilhos": [
+      "genero",
+      "masculin*",
+      "feminin*",
+      "neutr*"
+    ]
+  },
+  {
+    "id": "plural",
+    "titulo": "Plural dos substantivos (nominativo)",
+    "nivel": "A1",
+    "ordem": 8,
+    "requer": [
+      "genero"
+    ],
+    "resumo": "Masculinos e femininos fazem plural em -ы/-и; neutros em -а/-я. Existem plurais irregulares muito comuns: люди, дети, друзья.",
+    "explicacao": "Masculino e feminino: -ы (стол → столы, мама → мамы) ou -и depois de г, к, х, ж, ш, щ, ч e nas palavras em -й, -я, -ь (книга → книги, музей → музеи, неделя → недели, словарь → словари, ночь → ночи). Isso vem da 'regra das sete letras': depois de г, к, х, ж, ш, щ, ч nunca se escreve ы, só и. Neutro: -о → -а, -е → -я (окно → окна, море → моря, письмо → письма). Vários masculinos fazem plural em -а tônico: дом → дома, город → города, глаз → глаза, учитель → учителя, паспорт → паспорта. Irregulares importantes: человек → люди, ребёнок → дети, друг → друзья, брат → братья, стул → стулья, сын → сыновья, мать → матери, дочь → дочери, имя → имена, время → времена.",
+    "pontos_chave": [
+      "Masc./fem.: -ы, ou -и depois de г к х ж ш щ ч e em -й/-я/-ь.",
+      "Regra das sete letras: depois de г к х ж ш щ ч escreve-se и, nunca ы.",
+      "Neutro: -о → -а, -е → -я.",
+      "Alguns masculinos usam -а: дома, города, учителя.",
+      "Irregulares: люди, дети, друзья, братья.",
+      "Com o sujeito no plural, o verbo e o adjetivo que vem depois também vão para o plural: Дети играют. Наши соседи шумные."
+    ],
+    "erros_comuns": [
+      "'книгы' está errado; o certo é книги (regra das sete letras).",
+      "'человеки' está errado; o plural de человек é люди.",
+      "'домы' está errado; o certo é дома.",
+      "'други' está errado; o certo é друзья.",
+      "'Наши соседи очень шумный' está errado: соседи é plural → Наши соседи очень шумные."
+    ],
+    "exemplos": [
+      {
+        "ru": "Это мои книги.",
+        "pt": "Estes são os meus livros."
+      },
+      {
+        "ru": "Там большие дома.",
+        "pt": "Lá há casas grandes."
+      },
+      {
+        "ru": "Дети играют.",
+        "pt": "As crianças estão brincando."
+      },
+      {
+        "ru": "Мои друзья живут в Москве.",
+        "pt": "Meus amigos moram em Moscou."
+      }
+    ],
+    "gatilhos": [
+      "plural",
+      "plurais"
+    ]
+  },
+  {
+    "id": "adjetivos",
+    "titulo": "Adjetivos: concordância no nominativo",
+    "nivel": "A1",
+    "ordem": 9,
+    "requer": [
+      "genero"
+    ],
+    "resumo": "O adjetivo concorda com o substantivo em gênero, número e caso, e normalmente vem antes dele: новый дом, новая машина.",
+    "explicacao": "Terminações no nominativo: masculino -ый/-ий/-ой (новый, синий, большой); feminino -ая/-яя (новая, синяя); neutro -ое/-ее (новое, синее); plural -ые/-ие (новые, синие). Usa-se -ой no masculino quando a terminação é tônica (большой, молодой, другой). A regra das sete letras também vale: русский, хороший, большие (nunca 'русскый'). O adjetivo antes do substantivo forma um nome ('a casa nova': новый дом); depois dele, funciona como predicado ('a casa é nova': Дом новый). Para perguntar 'qual? / que tipo de?': какой? (masc.), какая? (fem.), какое? (neutro), какие? (plural). Lembre que -ого/-его se pronuncia com 'v' (нового = 'nóvava').",
+    "pontos_chave": [
+      "Masc. -ый/-ий/-ой, fem. -ая/-яя, neutro -ое/-ее, plural -ые/-ие.",
+      "O adjetivo concorda com o substantivo, não com o falante.",
+      "Regra das sete letras: русский, хорошие.",
+      "какой/какая/какое/какие = qual / que tipo de.",
+      "Forma curta: para dizer como alguém ESTÁ agora, usa-se a forma curta do adjetivo, que só muda com o gênero e o número: занят / занята / заняты (ocupado), готов / готова (pronto), рад / рада (contente). Я сегодня занят. Обед готов. A forma longa fica antes do substantivo: занятый человек.",
+      "Antes de um substantivo vai o adjetivo, que concorda com ele: Это вкусный суп. A forma em -о é advérbio e vai com o verbo ou sozinha: Суп вкусно пахнет. Это вкусно!"
+    ],
+    "erros_comuns": [
+      "Não concordar: 'новый машина' está errado; o certo é новая машина.",
+      "'русскый' está errado; o certo é русский.",
+      "Pôr o adjetivo depois do substantivo como em português sem querer dizer 'é': дом новый significa 'a casa é nova'.",
+      "'Он занятый сейчас' está errado; como predicado use a forma curta: Он занят.",
+      "'Это очень вкусно суп' está errado: antes do substantivo vai o adjetivo → Это очень вкусный суп."
+    ],
+    "exemplos": [
+      {
+        "ru": "Это новая машина.",
+        "pt": "Este é um carro novo."
+      },
+      {
+        "ru": "Москва — красивый город.",
+        "pt": "Moscou é uma cidade bonita."
+      },
+      {
+        "ru": "Какая интересная книга!",
+        "pt": "Que livro interessante!"
+      },
+      {
+        "ru": "Это хорошие новости.",
+        "pt": "Essas são boas notícias."
+      }
+    ],
+    "gatilhos": [
+      "adjetiv*",
+      "concord*",
+      "какой",
+      "какая",
+      "ocupad*",
+      "pront*",
+      "forma curta",
+      "занят",
+      "готов"
+    ]
+  },
+  {
+    "id": "presente",
+    "titulo": "Presente: as duas conjugações",
+    "nivel": "A1",
+    "ordem": 10,
+    "requer": [
+      "pronomes"
+    ],
+    "resumo": "Os verbos no presente seguem dois modelos: 1ª conjugação (читать: читаю, читаешь...) e 2ª conjugação (говорить: говорю, говоришь...). Um único presente serve para 'leio' e 'estou lendo'.",
+    "explicacao": "O infinitivo costuma terminar em -ть (читать, говорить). 1ª conjugação (vogal -е-): я читаю, ты читаешь, он/она читает, мы читаем, вы читаете, они читают. 2ª conjugação (vogal -и-): я говорю, ты говоришь, он/она говорит, мы говорим, вы говорите, они говорят. Regra prática: verbos em -ить costumam ser da 2ª conjugação, e verbos em -ать/-ять da 1ª. Há exceções frequentes da 2ª: видеть, смотреть, слышать, держать, спать. Quando a terminação é tônica, o е vira ё: жить → живу, живёшь. Alguns verbos mudam o radical: писать → пишу, пишешь; мочь → могу, можешь. Na 2ª conjugação, a 1ª pessoa às vezes muda a consoante: любить → люблю; видеть → вижу; ходить → хожу. Depois de ж, ш, ч, щ a 1ª pessoa termina em -у e a 3ª do plural em -ат: учить → учу, учат; слышать → слышу, слышат. O presente russo cobre 'eu leio' e 'eu estou lendo': Я читаю.",
+    "pontos_chave": [
+      "1ª conjugação: -ю/-у, -ешь, -ет, -ем, -ете, -ют/-ут.",
+      "2ª conjugação: -ю/-у, -ишь, -ит, -им, -ите, -ят/-ат.",
+      "Um só presente: Я читаю = leio / estou lendo.",
+      "Atenção às mudanças de radical: пишу, живу, люблю, вижу, хожу.",
+      "O verbo concorda com o sujeito também quando ele é um substantivo: um substantivo no singular pede a forma de он/она (Мой друг живёт в Москве), e um no plural, a forma de они (Мои друзья живут в Москве, Дети играют).",
+      "'Falar russo' é говорить по-русски ou говорить на русском (языке), com на + preposicional. Para dizer como alguém fala, use o advérbio: Он хорошо говорит по-русски.",
+      "Saber fazer algo (uma habilidade) é уметь + infinitivo: Я умею плавать (sei nadar), Ты умеешь готовить? Знать é saber uma informação: Я знаю его адрес."
+    ],
+    "erros_comuns": [
+      "Misturar conjugações: 'он говорет' está errado; o certo é говорит.",
+      "'они читат' está errado; o certo é читают.",
+      "Traduzir 'estou lendo' com estar: 'Я есть читаю' está errado; diga Я читаю.",
+      "'я пису' está errado; o certo é я пишу.",
+      "'Мои друзья живёт' está errado: друзья é plural, então o verbo vai na forma de они → Мои друзья живут.",
+      "'Я говорю на русский' está errado: com на a língua vai para o preposicional → Я говорю на русском (ou по-русски). 'Он говорит хороший по-русски' também: o certo é Он хорошо говорит по-русски.",
+      "'Я знаю плавать' está errado: saber fazer algo é уметь → Я умею плавать."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я читаю книгу.",
+        "pt": "Eu leio / estou lendo um livro."
+      },
+      {
+        "ru": "Ты говоришь по-русски?",
+        "pt": "Você fala russo?"
+      },
+      {
+        "ru": "Мы живём в Бразилии.",
+        "pt": "Nós moramos no Brasil."
+      },
+      {
+        "ru": "Что ты делаешь? Я пишу письмо.",
+        "pt": "O que você está fazendo? Estou escrevendo uma carta."
+      },
+      {
+        "ru": "Я умею играть на гитаре.",
+        "pt": "Eu sei tocar violão."
+      }
+    ],
+    "gatilhos": [
+      "presente",
+      "conjug*",
+      "уметь",
+      "умею",
+      "saber fazer",
+      "sei nadar",
+      "sei tocar",
+      "sei cozinhar"
+    ]
+  },
+  {
+    "id": "verbos_irregulares",
+    "titulo": "Verbos essenciais irregulares: хотеть, мочь, есть, пить",
+    "nivel": "A1",
+    "requer": [
+      "presente"
+    ],
+    "resumo": "Quatro verbos do dia a dia com conjugação irregular: хотеть (querer), мочь (poder), есть (comer) e пить (beber).",
+    "explicacao": "Alguns verbos muito usados não seguem os modelos regulares. хотеть mistura as duas conjugações: хочу, хочешь, хочет, хотим, хотите, хотят. мочь troca a consoante: могу, можешь, может, можем, можете, могут. есть (comer): ем, ешь, ест, едим, едите, едят. пить (beber): пью, пьёшь, пьёт, пьём, пьёте, пьют. Depois de хотеть e мочь vem o outro verbo no infinitivo: Я хочу спать. Ты можешь помочь?",
+    "pontos_chave": [
+      "хотеть: хочу, хочешь, хочет, хотим, хотите, хотят.",
+      "мочь: могу, можешь, может, можем, можете, могут.",
+      "есть (comer): ем, ешь, ест, едим, едите, едят. Não confundir com есть = 'há, existe' (У меня есть...).",
+      "пить: пью, пьёшь, пьёт, пьём, пьёте, пьют.",
+      "хотеть ou мочь + infinitivo: Я хочу спать. Ты можешь помочь?",
+      "'Dever / ter que' é должен + infinitivo. Должен não é um verbo: é uma forma curta de adjetivo, que concorda com o sujeito: я/ты/он должен (homem), я/ты/она должна (mulher), мы/вы/они должны. Он должен работать. Она должна работать. No passado entra был/была/были: Она должна была позвонить."
+    ],
+    "erros_comuns": [
+      "'Я хотю' está errado; o certo é Я хочу.",
+      "'Мы хочем' está errado; o certo é Мы хотим.",
+      "'Я можу' está errado; o certo é Я могу.",
+      "'Я пию' está errado; o certo é Я пью.",
+      "'Я могу говорю' está errado; depois de мочь, хотеть, уметь, любить o segundo verbo fica no infinitivo: Я могу говорить.",
+      "'Она должен работать' está errado: должен concorda com o sujeito → Она должна работать."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я хочу пить.",
+        "pt": "Estou com sede (quero beber)."
+      },
+      {
+        "ru": "Мы хотим есть.",
+        "pt": "Estamos com fome (queremos comer)."
+      },
+      {
+        "ru": "Ты можешь говорить медленно?",
+        "pt": "Você pode falar devagar?"
+      },
+      {
+        "ru": "Я ем суп.",
+        "pt": "Eu como sopa."
+      },
+      {
+        "ru": "Они пьют кофе.",
+        "pt": "Eles bebem café."
+      },
+      {
+        "ru": "Мы должны много заниматься.",
+        "pt": "Nós temos que estudar muito."
+      }
+    ],
+    "gatilhos": [
+      "irregular*",
+      "querer",
+      "comer",
+      "beber",
+      "хотеть",
+      "хочу",
+      "мочь",
+      "могу",
+      "пить",
+      "пью",
+      "dever",
+      "devo",
+      "deve",
+      "devemos",
+      "ter que",
+      "tenho que",
+      "tem que",
+      "должен",
+      "должна",
+      "должны"
+    ],
+    "ordem": 11
+  },
+  {
+    "id": "negacao",
+    "titulo": "Negação: не, нет e a dupla negação (никогда не, никто не)",
+    "nivel": "A1",
+    "ordem": 12,
+    "requer": [
+      "presente"
+    ],
+    "resumo": "Para negar, не vem antes do verbo; нет é 'não' (resposta) e 'não há'. Com никогда, никто, ничего, нигде e никуда o verbo também leva не: a dupla negação é obrigatória.",
+    "explicacao": "Para negar um verbo, coloque не logo antes dele: Я не знаю (eu não sei), Он не работает (ele não trabalha). нет é a resposta 'não' (Ты студент? — Нет, я не студент) e também 'não há / não tenho', com o genitivo: У меня нет времени. As palavras negativas começam com ни-: никогда (nunca), никто (ninguém), ничего (nada), нигде (em lugar nenhum), никуда (para lugar nenhum), никакой (nenhum). Diferente do português, em russo elas SEMPRE vêm com не antes do verbo, mesmo no começo da frase: 'ninguém sabe' tem uma negação só em português, mas em russo é Никто не знает, com duas. Do mesmo jeito: Я никогда не был в России (nunca estive na Rússia), Я ничего не вижу (não vejo nada), Он никуда не ходит (ele não vai a lugar nenhum). никто e ничто mudam de caso como кто e что: como objeto, use никого (Я никого не знаю = não conheço ninguém) e ничего; 'a ninguém' é никому (Я никому не скажу). Sem verbo, nas respostas curtas e em expressões prontas, não há не: Кто там? — Никто. Ничего страшного (não tem problema).",
+    "pontos_chave": [
+      "не vem logo antes do que é negado: Я не знаю, Это не мой дом.",
+      "нет = 'não' (resposta) ou 'não há' + genitivo: У меня нет брата.",
+      "Dupla negação obrigatória: никогда не, никто не, ничего не, нигде не, никуда не (Никто не знает).",
+      "Como objeto: никого (ninguém), ничего (nada); 'a ninguém' = никому: Я никого не вижу.",
+      "Sem verbo, não há не: Кто там? — Никто. Ничего страшного."
+    ],
+    "erros_comuns": [
+      "'Я никогда был в России' está errado; com никогда o verbo leva не: Я никогда не был в России.",
+      "'Никто знает' está errado; o certo é Никто не знает.",
+      "'Я не знаю никто' está errado; como objeto use никого: Я никого не знаю.",
+      "'Я нет знаю' está errado; para negar o verbo use не: Я не знаю."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я никогда не был в России.",
+        "pt": "Eu nunca estive na Rússia."
+      },
+      {
+        "ru": "Никто не знает.",
+        "pt": "Ninguém sabe."
+      },
+      {
+        "ru": "Я ничего не вижу.",
+        "pt": "Não vejo nada."
+      },
+      {
+        "ru": "Я никого не знаю здесь.",
+        "pt": "Não conheço ninguém aqui."
+      },
+      {
+        "ru": "Он никуда не ходит.",
+        "pt": "Ele não vai a lugar nenhum."
+      }
+    ],
+    "gatilhos": [
+      "negação",
+      "negacao",
+      "negar",
+      "negativ*",
+      "dupla negação",
+      "nunca",
+      "ninguém",
+      "ninguem",
+      "nenhum",
+      "nenhuma",
+      "nada",
+      "никогда",
+      "никто",
+      "ничего",
+      "никого",
+      "нигде",
+      "никуда",
+      "никакой"
+    ]
+  },
+  {
+    "id": "passado",
+    "titulo": "Pretérito (passado)",
+    "nivel": "A1",
+    "ordem": 13,
+    "requer": [
+      "presente",
+      "genero"
+    ],
+    "resumo": "O passado é formado com -л, -ла, -ло, -ли. Ele não muda por pessoa, só por gênero e número do sujeito.",
+    "explicacao": "Tire o -ть do infinitivo e acrescente -л (masculino), -ла (feminino), -ло (neutro) ou -ли (plural): читать → читал, читала, читало, читали. Quem fala escolhe pelo próprio gênero: um homem diz Я читал; uma mulher diz Я читала. Com вы (mesmo uma pessoa só, no formal) usa-se sempre o plural: Вы читали. O verbo быть no passado: был, была, было, были (Я был дома = eu estava em casa). Irregulares frequentes: идти → шёл, шла, шли; мочь → мог, могла, могли; есть (comer) → ел, ела, ели. Atenção: a escolha entre читал e прочитал não é de tempo, é de aspecto (veja o tópico sobre aspecto).",
+    "pontos_chave": [
+      "-л / -ла / -ло / -ли, conforme o gênero e o número do sujeito.",
+      "Não há terminação por pessoa: я/ты/он читал.",
+      "вы pede sempre -ли: Вы были.",
+      "быть: был, была, было, были."
+    ],
+    "erros_comuns": [
+      "Conjugar por pessoa: 'я читалю' está errado.",
+      "Esquecer o gênero: 'Она читал' está errado; o certo é Она читала.",
+      "'Вы был' está errado; o certo é Вы были.",
+      "'Вчера я буду дома' está errado: вчера (ontem) pede o passado → Вчера я был (была) дома.",
+      "'Вчера я дома' está errado: no presente o быть some (Я дома), mas no passado ele aparece → Вчера я был (была) дома; Вчера мы были в кино."
+    ],
+    "exemplos": [
+      {
+        "ru": "Вчера я читал книгу.",
+        "pt": "Ontem eu li um livro (dito por um homem)."
+      },
+      {
+        "ru": "Она жила в Москве.",
+        "pt": "Ela morava em Moscou."
+      },
+      {
+        "ru": "Мы были дома.",
+        "pt": "Nós estávamos em casa."
+      },
+      {
+        "ru": "Где ты был вчера?",
+        "pt": "Onde você estava ontem? (para um homem)"
+      }
+    ],
+    "gatilhos": [
+      "passado",
+      "preterit*"
+    ]
+  },
+  {
+    "id": "casos",
+    "titulo": "Os 6 casos: visão geral",
+    "nivel": "A1",
+    "ordem": 14,
+    "requer": [
+      "genero",
+      "presente"
+    ],
+    "resumo": "Em russo, o final das palavras muda conforme a função na frase. São 6 casos: nominativo, genitivo, dativo, acusativo, instrumental e preposicional.",
+    "explicacao": "Nominativo (кто? что?): sujeito. Книга здесь. Genitivo (кого? чего?): posse, ausência, quantidade, 'de'. Это книга брата. Dativo (кому? чему?): para quem / a quem. Я даю книгу брату. Acusativo (кого? что?): objeto direto e direção com в/на. Я читаю книгу. Instrumental (кем? чем?): 'com', instrumento, profissão. Я пишу ручкой. Я гуляю с братом. Preposicional (о ком? о чём? где?): sempre com preposição (о, в, на): Я думаю о книге. Книга в сумке. Exemplo completo com книга: книга, книги, книге, книгу, книгой, о книге. A ordem tradicional é Nominativo, Genitivo, Dativo, Acusativo, Instrumental, Preposicional; os russos a decoram com a frase 'Иван Родил Девчонку, Велел Тащить Пелёнку' (as iniciais И-Р-Д-В-Т-П são as iniciais dos nomes russos dos casos). Como o caso mostra a função, a ordem das palavras é mais livre que no português: Книгу читает мама também quer dizer 'a mamãe lê o livro'.",
+    "pontos_chave": [
+      "Ordem: nominativo, genitivo, dativo, acusativo, instrumental, preposicional.",
+      "Cada caso responde a uma pergunta: кто/что, кого/чего, кому/чему, кого/что, кем/чем, о ком/о чём.",
+      "Preposições exigem casos específicos (в + preposicional = onde; в + acusativo = para onde).",
+      "Quem define o sujeito é o caso, não a ordem das palavras."
+    ],
+    "erros_comuns": [
+      "Deixar tudo no nominativo: 'Я читаю книга' está errado; o certo é книгу.",
+      "Achar que a primeira palavra é sempre o sujeito."
+    ],
+    "exemplos": [
+      {
+        "ru": "Мама читает книгу.",
+        "pt": "A mamãe lê um livro (книгу: acusativo)."
+      },
+      {
+        "ru": "Это книга мамы.",
+        "pt": "Este é o livro da mamãe (мамы: genitivo)."
+      },
+      {
+        "ru": "Я даю книгу маме.",
+        "pt": "Eu dou o livro para a mamãe (маме: dativo)."
+      },
+      {
+        "ru": "Я гуляю с мамой.",
+        "pt": "Eu passeio com a mamãe (мамой: instrumental)."
+      },
+      {
+        "ru": "Я думаю о маме.",
+        "pt": "Eu penso na mamãe (о маме: preposicional)."
+      }
+    ],
+    "gatilhos": [
+      "caso",
+      "casos",
+      "declina*",
+      "declin*"
+    ]
+  },
+  {
+    "id": "acusativo",
+    "titulo": "Acusativo: objeto direto e direção",
+    "nivel": "A1",
+    "ordem": 15,
+    "requer": [
+      "casos"
+    ],
+    "resumo": "O acusativo marca o objeto direto (Я читаю книгу) e a direção com в/на (Я иду в школу). No feminino -а vira -у; masculinos animados ganham -а.",
+    "explicacao": "Usos: objeto direto (o que? quem?) e direção com в/на ('para onde?'): Я иду в школу, Мы едем на работу. Também em expressões de tempo: в понедельник (na segunda-feira), каждый день. Terminações no singular: feminino -а → -у, -я → -ю (книга → книгу, неделя → неделю); feminino em -ь não muda (ночь, дверь). Masculino inanimado e neutro não mudam (Я вижу стол, Я вижу окно). Masculino animado (pessoas e animais) fica igual ao genitivo, com -а/-я: брат → брата, учитель → учителя, кот → кота. Masculinos em -а/-я seguem o feminino: папа → папу, дедушка → дедушку. Adjetivo feminino: -ую/-юю (новую книгу). Pronomes: меня, тебя, его, её, нас, вас, их (Я люблю тебя).",
+    "pontos_chave": [
+      "Feminino: -а → -у, -я → -ю; em -ь não muda.",
+      "Masculino inanimado e neutro: não mudam.",
+      "Masculino animado: -а/-я (брата, кота).",
+      "в/на + acusativo = para onde (в школу, на работу).",
+      "Pronomes: меня, тебя, его, её, нас, вас, их.",
+      "Perguntar a alguém: спросить/спрашивать + acusativo (Можно спросить тебя?), ao contrário do português 'perguntar a você'. Já звонить/позвонить pede o dativo: Я позвоню тебе."
+    ],
+    "erros_comuns": [
+      "'Я читаю книга' está errado; o certo é Я читаю книгу.",
+      "'Я вижу брат' está errado; o certo é Я вижу брата (animado).",
+      "Confundir direção e lugar: 'Я иду в школе' está errado; o certo é в школу.",
+      "Lugar (onde?) NÃO é acusativo: 'Я живу в Москве' é preposicional. Só a direção (para onde?) usa acusativo: Я еду в Москву.",
+      "'Я люблю ты' está errado; o certo é Я люблю тебя.",
+      "'Я хочу спросить тебе' está errado; o certo é Я хочу спросить тебя.",
+      "'Я жду для тебя' ('espero por você') está errado: ждать leva o objeto direto → Я жду тебя."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я читаю интересную книгу.",
+        "pt": "Estou lendo um livro interessante."
+      },
+      {
+        "ru": "Я вижу брата.",
+        "pt": "Eu vejo o (meu) irmão."
+      },
+      {
+        "ru": "Мы идём в парк.",
+        "pt": "Nós estamos indo ao parque."
+      },
+      {
+        "ru": "Я люблю тебя.",
+        "pt": "Eu te amo."
+      }
+    ],
+    "gatilhos": [
+      "acusativ*",
+      "objeto direto"
+    ]
+  },
+  {
+    "id": "preposicional",
+    "titulo": "Preposicional: onde? e sobre o quê?",
+    "nivel": "A1",
+    "ordem": 16,
+    "requer": [
+      "casos"
+    ],
+    "resumo": "O preposicional vem sempre depois de uma preposição: в/на (onde) e о (sobre). A terminação quase sempre é -е: в Москве, на столе, о книге.",
+    "explicacao": "в/на + preposicional = onde: в школе, на работе. о + preposicional = sobre: о книге, о музыке (antes de vogal vira об: об отце). Terminação padrão -е: стол → на столе, книга → в книге, окно → в окне, Москва → в Москве. Exceções: palavras em -ия, -ие, -ий fazem -ии (Россия → в России, Бразилия → в Бразилии, здание → в здании); femininos em -ь fazem -и (тетрадь → в тетради, площадь → на площади). Alguns masculinos usam -у tônico depois de в/на: в саду, в лесу, на полу, в аэропорту. в = dentro (в доме, в городе, в Бразилии); на = sobre uma superfície, com eventos e com algumas palavras fixas (на столе, на концерте, на работе, на улице, на почте, на вокзале). Pronomes: обо мне, о тебе, о нём, о ней, о нас, о вас, о них.",
+    "pontos_chave": [
+      "Sempre com preposição: в, на, о.",
+      "Terminação padrão: -е.",
+      "-ия/-ие/-ий → -ии (в России); feminino em -ь → -и.",
+      "в = dentro; на = sobre / eventos / palavras fixas (на работе, на улице).",
+      "Lugar (onde?) = preposicional; direção (para onde?) = acusativo.",
+      "Tocar um instrumento: играть на + preposicional (играть на гитаре). Jogar: играть в + acusativo (играть в футбол).",
+      "'Casado com': o homem é женат на + preposicional (Он женат на Анне); a mulher é замужем за + instrumental (Она замужем за Иваном). Casar-se: жениться на / выйти замуж за + acusativo.",
+      "Superfícies em que se senta ou deita usam на: на стуле (cadeira), на диване (sofá), на скамейке (banco). A poltrona é exceção, com в: в кресле."
+    ],
+    "erros_comuns": [
+      "'в Россие' está errado; o certo é в России.",
+      "'в работе' para 'no trabalho' está errado; o certo é на работе.",
+      "'Я думаю о ты' está errado; o certo é Я думаю о тебе.",
+      "Usar preposicional para direção: 'Я иду в школе' está errado; o certo é в школу.",
+      "'Я играю гитару' (como 'toco violão') está errado; o certo é Я играю на гитаре.",
+      "'Он женат с Анной' está errado; o certo é Он женат на Анне.",
+      "'Я сижу в стуле' está errado; o certo é Я сижу на стуле.",
+      "'Я был на банке' e 'Я иду на магазин' estão errados: магазин, банк, школа, кафе, музей, больница pedem в → в банке, в магазин (на fica para почта, работа, концерт, вокзал, улица...)."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я живу в Бразилии.",
+        "pt": "Eu moro no Brasil."
+      },
+      {
+        "ru": "Книга на столе.",
+        "pt": "O livro está na mesa."
+      },
+      {
+        "ru": "Мы говорим о музыке.",
+        "pt": "Nós falamos sobre música."
+      },
+      {
+        "ru": "Папа на работе.",
+        "pt": "O papai está no trabalho."
+      }
+    ],
+    "gatilhos": [
+      "preposicional",
+      "в",
+      "на",
+      "onde fica",
+      "onde esta",
+      "tocar",
+      "instrumento",
+      "violão",
+      "violao",
+      "guitarra",
+      "casado",
+      "casada",
+      "casar",
+      "женат",
+      "замужем",
+      "cadeira",
+      "sofa",
+      "sofá",
+      "sentad*"
+    ]
+  },
+  {
+    "id": "genitivo",
+    "titulo": "Genitivo: posse, ausência e quantidade",
+    "nivel": "A1",
+    "ordem": 17,
+    "requer": [
+      "casos"
+    ],
+    "resumo": "O genitivo expressa 'de' (posse), ausência com нет, quantidades e vem depois de preposições como у, из, без, для. Também forma 'eu tenho': у меня есть.",
+    "explicacao": "Usos: posse ('de'): машина папы, книга брата. Ausência com нет: У меня нет времени. Quantidade: много воды, мало времени, сколько денег. Depois das preposições у, из, от, до, без, для, после, около: из Бразилии, без сахара, для мамы, после работы. 'Ter': у меня есть брат (eu tenho um irmão); na negativa, o que falta vai para o genitivo: у меня нет брата. Terminações no singular: masculino e neutro -а/-я (брат → брата, стол → стола, музей → музея, окно → окна, море → моря); feminino -ы, ou -и depois de г к х ж ш щ ч e nas palavras em -я/-ь (мама → мамы, книга → книги, неделя → недели, ночь → ночи). Pronomes depois de у: у меня, у тебя, у него, у неё, у нас, у вас, у них.",
+    "pontos_chave": [
+      "Posse: книга брата (o livro do irmão).",
+      "нет + genitivo: нет времени.",
+      "у меня есть + nominativo = eu tenho; у меня нет + genitivo = eu não tenho.",
+      "Depois de у, из, от, до, без, для, после, около.",
+      "Terminações: masc./neutro -а/-я; fem. -ы/-и.",
+      "Alguns verbos pedem o genitivo: бояться (ter medo de) e стесняться (ter vergonha de). Я боюсь темноты. Falando de animais ou pessoas em geral, usa-se o plural: Я боюсь собак. Com outro verbo, vem o infinitivo: Я боюсь летать.",
+      "Depois de много (muito), мало (pouco), несколько (alguns) e сколько (quanto) vem o genitivo. Com coisas que se contam, o genitivo PLURAL: много книг, несколько дней, сколько братьев. Com coisas que não se contam, o genitivo singular: много воды, мало времени. Alguns plurais do genitivo são irregulares: друг → много друзей, человек → много людей, ребёнок → много детей, год → много лет.",
+      "в течение (durante) pede o genitivo: в течение недели (durante uma semana), в течение двух лет."
+    ],
+    "erros_comuns": [
+      "'У меня нет брат' está errado; o certo é У меня нет брата.",
+      "'Я имею машину' soa estranho; diga У меня есть машина.",
+      "'У я есть' está errado; o certo é У меня есть.",
+      "Usar от para posse: 'книга от брата' significa 'livro (presente) do irmão'; posse é книга брата.",
+      "'Я боюсь собаку' está errado: бояться pede o genitivo → Я боюсь собак (cães em geral) ou Я боюсь этой собаки.",
+      "'На столе много книга' e 'У меня несколько книги' estão errados: depois de много e несколько vem o genitivo plural → много книг, несколько книг.",
+      "'Я не имею машины' soa estrangeiro; diga У меня нет машины.",
+      "'в течение два года' está errado: depois de в течение vem o genitivo → в течение двух лет."
+    ],
+    "exemplos": [
+      {
+        "ru": "Это машина папы.",
+        "pt": "Este é o carro do papai."
+      },
+      {
+        "ru": "У меня есть кошка.",
+        "pt": "Eu tenho uma gata."
+      },
+      {
+        "ru": "У меня нет времени.",
+        "pt": "Eu não tenho tempo."
+      },
+      {
+        "ru": "Я из Бразилии.",
+        "pt": "Eu sou do Brasil."
+      },
+      {
+        "ru": "Я боюсь темноты.",
+        "pt": "Eu tenho medo do escuro."
+      },
+      {
+        "ru": "В нашем городе много парков.",
+        "pt": "Na nossa cidade há muitos parques."
+      }
+    ],
+    "gatilhos": [
+      "genitiv*",
+      "posse",
+      "nao tenho",
+      "eu tenho",
+      "tenho um",
+      "tenho uma",
+      "нет",
+      "у меня",
+      "medo",
+      "ter medo",
+      "vergonha",
+      "бояться",
+      "боюсь",
+      "боится",
+      "много",
+      "мало",
+      "несколько",
+      "сколько",
+      "muitos",
+      "muitas",
+      "poucos",
+      "alguns",
+      "algumas"
+    ]
+  },
+  {
+    "id": "dativo",
+    "titulo": "Dativo: para quem? e мне нравится",
+    "nivel": "A1",
+    "ordem": 18,
+    "requer": [
+      "casos"
+    ],
+    "resumo": "O dativo indica 'para quem / a quem' (Я пишу маме) e aparece em construções muito usadas: мне нравится (eu gosto), мне 30 лет (tenho 30 anos), мне нужно (preciso).",
+    "explicacao": "Objeto indireto: Я пишу маме. Я дал брату книгу. Gostar: мне нравится + o que agrada no nominativo (literalmente 'me agrada'): Мне нравится музыка; no plural, o verbo vai para o plural: Мне нравятся книги. Idade: Мне двадцать лет. Necessidade: мне нужно / мне надо + infinitivo (Мне нужно работать). Sensações: мне холодно (estou com frio), мне скучно (estou entediado). Preposições: к (para perto de, à casa de: к врачу) e по (por, ao longo de: по телефону, по улице). Terminações no singular: masculino e neutro -у/-ю (брат → брату, учитель → учителю, окно → окну); feminino -е (мама → маме, Таня → Тане); femininos em -ь e em -ия fazem -и (ночь → ночи, Мария → Марии). Pronomes: мне, тебе, ему, ей, нам, вам, им.",
+    "pontos_chave": [
+      "A quem / para quem: Я пишу маме.",
+      "мне нравится + nominativo; o verbo concorda com o que agrada (нравятся no plural).",
+      "Idade: мне 30 лет.",
+      "мне нужно / мне надо + infinitivo.",
+      "Pronomes: мне, тебе, ему, ей, нам, вам, им.",
+      "Sentir falta: скучать по + dativo: Я скучаю по тебе (sinto sua falta), Мы скучаем по дому.",
+      "Sensações (frio, calor, tédio): a pessoa no dativo + uma palavra de estado em -о, que não muda (não é nominativo nem adjetivo): Мне жарко (estou com calor).",
+      "'Eu preciso de X' é мне нужен / нужна / нужно / нужны + X no nominativo. X é o sujeito, e нужен concorda com ele em gênero e número: Мне нужен словарь (masc.), Мне нужна книга (fem.), Мне нужно время (neutro), Мне нужны деньги (plural). Com verbo, usa-se нужно + infinitivo: Мне нужно работать.",
+      "Com нравиться, quem agrada é o sujeito: fica no nominativo, e o verbo concorda com ele. Quem gosta vai para o dativo: Она мне нравится (eu gosto dela), Они ему нравятся (ele gosta deles), Ты мне нравишься."
+    ],
+    "erros_comuns": [
+      "'Я нравлюсь музыка' está errado; o certo é Мне нравится музыка.",
+      "'Я 25 лет' está errado; o certo é Мне 25 лет.",
+      "'Мне нравится книги' está errado; o certo é Мне нравятся книги.",
+      "'Я пишу мама' está errado; o certo é Я пишу маме.",
+      "'Я скучаю тебя' está errado; o certo é Я скучаю по тебе.",
+      "'Я звоню для мамы' ('ligo para a mãe') está errado: звонить pede o dativo sem preposição → Я звоню маме.",
+      "'Мне нужен книга' está errado: книга é feminino, então нужна → Мне нужна книга.",
+      "'Ему нравится её' está errado: quem agrada fica no nominativo → Она ему нравится.",
+      "'Я иду в врача' está errado: para ir até uma pessoa (ao médico, à casa da avó) usa-se к + dativo → Я иду к врачу, Мы едем к бабушке.",
+      "'Мне холодный' está errado: o que a pessoa sente vai com o dativo + advérbio → Мне холодно, Ей скучно.",
+      "'Сколько лет у тебя?' está errado: a idade usa o dativo, sem у → Сколько тебе лет?"
+    ],
+    "exemplos": [
+      {
+        "ru": "Мне нравится русский язык.",
+        "pt": "Eu gosto da língua russa."
+      },
+      {
+        "ru": "Я пишу письмо другу.",
+        "pt": "Estou escrevendo uma carta para um amigo."
+      },
+      {
+        "ru": "Сколько тебе лет? Мне тридцать лет.",
+        "pt": "Quantos anos você tem? Tenho trinta anos."
+      },
+      {
+        "ru": "Мне нужно работать.",
+        "pt": "Eu preciso trabalhar."
+      },
+      {
+        "ru": "Мне нужна новая книга.",
+        "pt": "Eu preciso de um livro novo."
+      },
+      {
+        "ru": "Завтра я иду к врачу.",
+        "pt": "Amanhã eu vou ao médico."
+      }
+    ],
+    "gatilhos": [
+      "dativ*",
+      "gosto",
+      "gostar",
+      "anos",
+      "idade",
+      "preciso",
+      "нравится",
+      "нравятся",
+      "мне",
+      "скучать",
+      "скучаю",
+      "sentir falta",
+      "saudade",
+      "precisa",
+      "precisamos",
+      "precisar",
+      "нужен",
+      "нужна",
+      "нужны"
+    ]
+  },
+  {
+    "id": "instrumental",
+    "titulo": "Instrumental: com quem? com o quê?",
+    "nivel": "A1",
+    "ordem": 19,
+    "requer": [
+      "casos"
+    ],
+    "resumo": "O instrumental indica o instrumento (писать ручкой), a companhia com с (с другом) e a profissão com работать/быть (работаю врачом).",
+    "explicacao": "Instrumento, sem preposição: писать ручкой (escrever com caneta), есть ложкой. Companhia, com с: с другом, с мамой, кофе с молоком. Profissão ou estado com работать, быть (no passado/futuro) e стать: Я работаю врачом, Он был студентом. Interesses: заниматься спортом (praticar esporte), интересоваться музыкой. Preposições de lugar: над (acima de), под (debaixo de), перед (na frente de), за (atrás de), между (entre), рядом с (ao lado de). Terminações no singular: masculino e neutro -ом/-ем/-ём (брат → братом, учитель → учителем, окно → окном, словарь → словарём); feminino -ой/-ей/-ёй (мама → мамой, неделя → неделей, семья → семьёй); femininos em -ь fazem -ью (ночь → ночью, мать → матерью). Pronomes: мной, тобой, им, ей, нами, вами, ими; depois de с: со мной, с тобой, с ним, с ней, с нами, с вами, с ними.",
+    "pontos_chave": [
+      "Instrumento sem preposição: пишу ручкой.",
+      "с + instrumental = com (companhia): с другом.",
+      "Profissão: работать кем? → врачом.",
+      "Masc./neutro -ом/-ем; fem. -ой/-ей; fem. em -ь → -ью.",
+      "со мной (não 'с мной').",
+      "'Concordar com alguém' é согласен (homem) / согласна (mulher) / согласны (plural) с + instrumental: Я согласен с тобой, Она согласна с мамой.",
+      "Alguns verbos pedem o instrumental sem preposição: интересоваться (interessar-se por), заниматься (praticar), увлекаться (gostar muito de): Я интересуюсь музыкой, Я занимаюсь спортом, Он увлекается футболом."
+    ],
+    "erros_comuns": [
+      "'Я работаю врач' está errado; o certo é Я работаю врачом.",
+      "'кофе с молоко' está errado; o certo é кофе с молоком.",
+      "'с мной' está errado; o certo é со мной.",
+      "Usar с para instrumento: 'пишу с ручкой' está errado; o certo é пишу ручкой.",
+      "'Я согласен тебе' está errado; o certo é Я согласен с тобой.",
+      "'Я интересуюсь в музыке' está errado: интересоваться pede o instrumental, sem preposição → Я интересуюсь музыкой.",
+      "'Я работаю как учитель' está errado: a profissão vai no instrumental, sem как → Я работаю учителем.",
+      "'Я встретился друга' está errado: встретиться (e познакомиться, поздороваться) pede с + instrumental → Я встретился с другом."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я пью кофе с молоком.",
+        "pt": "Eu tomo café com leite."
+      },
+      {
+        "ru": "Он работает учителем.",
+        "pt": "Ele trabalha como professor."
+      },
+      {
+        "ru": "Я гуляю с собакой.",
+        "pt": "Eu passeio com o cachorro."
+      },
+      {
+        "ru": "Мы занимаемся спортом.",
+        "pt": "Nós praticamos esporte."
+      },
+      {
+        "ru": "Я интересуюсь музыкой.",
+        "pt": "Eu me interesso por música."
+      },
+      {
+        "ru": "Я согласна с тобой.",
+        "pt": "Eu concordo com você (falando uma mulher)."
+      },
+      {
+        "ru": "Вчера я встретился с другом.",
+        "pt": "Ontem eu me encontrei com um amigo."
+      }
+    ],
+    "gatilhos": [
+      "instrumental",
+      "profissao",
+      "trabalho como",
+      "com quem",
+      "со мной",
+      "с",
+      "concordo",
+      "concorda",
+      "concordar",
+      "interesso",
+      "interessa",
+      "interessar",
+      "согласен",
+      "согласна",
+      "интересоваться",
+      "интересуюсь"
+    ]
+  },
+  {
+    "id": "reflexivos",
+    "titulo": "Verbos com -ся: учиться, заниматься, называться",
+    "nivel": "A1",
+    "requer": [
+      "presente",
+      "instrumental"
+    ],
+    "resumo": "Verbos terminados em -ся/-сь: conjugam como os outros e a partícula fica no fim (-ся depois de consoante, -сь depois de vogal).",
+    "explicacao": "Muitos verbos russos terminam em -ся. Às vezes a ideia é reflexiva (одеваться = vestir-se), mas muitas vezes é só parte do verbo: учиться (estudar numa escola), заниматься (praticar, ocupar-se), нравиться (agradar), называться (chamar-se, para coisas). Conjugue o verbo normalmente e coloque -ся depois de consoante e -сь depois de vogal: я учусь, ты учишься, он учится, мы учимся, вы учитесь, они учатся. No passado: учился, училась, учились. Esses verbos não levam objeto direto: заниматься pede o instrumental (заниматься спортом).",
+    "pontos_chave": [
+      "-ся depois de consoante (учится, учишься); -сь depois de vogal (учусь, учитесь).",
+      "учиться: учусь, учишься, учится, учимся, учитесь, учатся.",
+      "заниматься + instrumental: Я занимаюсь спортом.",
+      "Pronúncia: -тся e -ться soam como 'tsa': учится (útchitsa).",
+      "учить = estudar uma matéria (учу русский язык); учиться = estudar em algum lugar (учусь в университете).",
+      "'Tomar banho' é принимать душ (chuveiro) ou принимать ванну (banheira), ou só мыться: Я принимаю душ каждое утро. Com душ não se usa брать."
+    ],
+    "erros_comuns": [
+      "Esquecer o -ся: 'Я учу в университете' quer dizer 'eu ensino na universidade'; para 'eu estudo' diga Я учусь в университете.",
+      "'Я занимаюсь спорт' está errado; o certo é Я занимаюсь спортом.",
+      "Usar -ся depois de vogal: 'Я учуся' está errado; o certo é Я учусь.",
+      "'Как называется твоя сестра?' está errado: para pessoas use зовут + acusativo → Как зовут твою сестру?",
+      "'Я беру душ' está errado; o certo é Я принимаю душ.",
+      "'Я учусь русский язык' está errado: учиться não leva objeto direto. Diga Я учу (ou изучаю) русский язык, ou Я учусь русскому языку (com dativo)."
+    ],
+    "exemplos": [
+      {
+        "ru": "Я учусь в университете.",
+        "pt": "Eu estudo na universidade."
+      },
+      {
+        "ru": "Она занимается спортом.",
+        "pt": "Ela pratica esporte."
+      },
+      {
+        "ru": "Как называется эта улица?",
+        "pt": "Como se chama esta rua?"
+      },
+      {
+        "ru": "Мы учимся говорить по-русски.",
+        "pt": "Estamos aprendendo a falar russo."
+      }
+    ],
+    "gatilhos": [
+      "reflexiv*",
+      "-ся",
+      "-сь",
+      "учиться",
+      "учусь",
+      "заниматься",
+      "занимаюсь",
+      "называться",
+      "называется",
+      "tomar banho",
+      "banho",
+      "chuveiro",
+      "душ"
+    ],
+    "ordem": 20
+  },
+  {
+    "id": "aspecto",
+    "titulo": "Aspecto verbal: imperfectivo × perfectivo",
+    "nivel": "A1",
+    "ordem": 21,
+    "requer": [
+      "passado"
+    ],
+    "resumo": "Quase todo verbo russo vem em par: imperfectivo (processo, repetição, hábito, ou só nomear a ação) e perfectivo (ação completa, resultado, uma vez). Aspecto NÃO é tempo verbal: os dois aspectos têm passado.",
+    "explicacao": "Pares comuns (imperfectivo / perfectivo): делать / сделать (fazer), читать / прочитать (ler), писать / написать (escrever), говорить / сказать (dizer), покупать / купить (comprar), брать / взять (pegar), видеть / увидеть (ver), учить / выучить (aprender, decorar), звонить / позвонить (ligar). O imperfectivo fala do processo, da duração, da repetição ou do hábito, ou apenas nomeia a ação: Я долго делал уроки (fiquei fazendo as lições por muito tempo), Я часто покупаю хлеб (compro pão com frequência), Я читал эту книгу (já li esse livro, como experiência). O perfectivo fala do resultado, de uma ação única concluída ou de uma sequência de ações: Я сделал уроки (terminei as lições), Вчера я купил хлеб (ontem comprei pão). Formas: o imperfectivo tem presente (делаю), passado (делал) e futuro composto (буду делать). O perfectivo tem passado (сделал) e futuro simples (сделаю = vou fazer / farei), mas NÃO tem presente. Portanto делать × сделать NÃO é 'presente × passado': Я делал e Я сделал são os dois passados. Comparação aproximada com o português: o passado imperfectivo lembra 'fazia / estive fazendo', e o perfectivo lembra 'fiz (e terminei)'. Como se forma o perfectivo: com prefixo (писать → написать, читать → прочитать, делать → сделать), com mudança de sufixo (покупать → купить, решать → решить) ou com outro verbo (брать → взять, говорить → сказать).",
+    "pontos_chave": [
+      "Aspecto ≠ tempo: делал e сделал são os dois passados.",
+      "Imperfectivo = processo, duração, repetição, hábito.",
+      "Perfectivo = resultado, ação única concluída.",
+      "Sequência de ações concluídas, uma depois da outra → perfectivo em todas: Я пришёл домой, поужинал и лёг спать. Já 'estava fazendo X quando Y aconteceu' é imperfectivo + perfectivo: Я читал, когда он позвонил.",
+      "Perfectivo não tem presente: сделаю é futuro (vou fazer).",
+      "Futuro imperfectivo: буду + infinitivo (буду делать).",
+      "Pistas: часто, всегда, каждый день, долго → imperfectivo; уже, наконец, вдруг → em geral perfectivo."
+    ],
+    "erros_comuns": [
+      "Achar que o imperfectivo é presente e o perfectivo é passado. Isso está ERRADO: Я делал / Я сделал são dois passados.",
+      "Usar perfectivo para hábito: 'Я каждый день сделаю' está errado; o certo é Я каждый день делаю.",
+      "Achar que 'я сделаю' é presente: é futuro (farei).",
+      "'Я буду сделать' está errado; diga Я сделаю ou Я буду делать."
+    ],
+    "exemplos": [
+      {
+        "ru": "Вчера я долго делал домашнее задание.",
+        "pt": "Ontem fiquei muito tempo fazendo a lição de casa (processo)."
+      },
+      {
+        "ru": "Я уже сделал домашнее задание.",
+        "pt": "Eu já terminei a lição de casa (resultado)."
+      },
+      {
+        "ru": "Я каждый день читаю.",
+        "pt": "Eu leio todo dia (hábito)."
+      },
+      {
+        "ru": "Завтра я прочитаю эту книгу.",
+        "pt": "Amanhã vou ler este livro até o fim (futuro perfectivo)."
+      },
+      {
+        "ru": "Я пришёл домой, поужинал и лёг спать.",
+        "pt": "Cheguei em casa, jantei e fui dormir (sequência de ações concluídas)."
+      }
+    ],
+    "gatilhos": [
+      "aspecto*",
+      "perfectiv*",
+      "imperfectiv*",
+      "ate o fim",
+      "terminar"
+    ]
+  },
+  {
+    "id": "futuro",
+    "titulo": "Futuro",
+    "nivel": "A1",
+    "ordem": 22,
+    "requer": [
+      "aspecto"
+    ],
+    "resumo": "Duas formas de futuro: буду + infinitivo imperfectivo (Я буду читать) e o verbo perfectivo conjugado (Я прочитаю).",
+    "explicacao": "Futuro imperfectivo (processo, duração, ação sem foco no resultado): буду, будешь, будет, будем, будете, будут + infinitivo imperfectivo: Завтра я буду работать. Futuro perfectivo (resultado, ação única que vai se completar): conjuga-se o verbo perfectivo com as mesmas terminações do presente, mas o sentido é futuro: Я прочитаю книгу (vou ler o livro até o fim), Я позвоню тебе (vou te ligar). O verbo быть sozinho no futuro: Завтра я буду дома (amanhã estarei em casa). Nunca se usa буду com verbo perfectivo.",
+    "pontos_chave": [
+      "буду + infinitivo imperfectivo: буду читать.",
+      "Perfectivo conjugado = futuro: прочитаю, позвоню.",
+      "Nunca буду + perfectivo.",
+      "Я буду дома = estarei em casa.",
+      "'Ter' no futuro é у меня будет + nominativo (у меня будет время, у нас будут гости); no passado, у меня был / была / было / были, concordando com a coisa (у меня была собака). Com иметь (я буду иметь время) soa artificial."
+    ],
+    "erros_comuns": [
+      "'Я буду прочитать' está errado; diga Я прочитаю.",
+      "'Я буду читаю' está errado; o certo é Я буду читать.",
+      "'Я буду иметь время' está errado; o certo é У меня будет время."
+    ],
+    "exemplos": [
+      {
+        "ru": "Завтра я буду работать.",
+        "pt": "Amanhã vou trabalhar."
+      },
+      {
+        "ru": "Я позвоню тебе вечером.",
+        "pt": "Vou te ligar à noite."
+      },
+      {
+        "ru": "Что ты будешь делать в субботу?",
+        "pt": "O que você vai fazer no sábado?"
+      },
+      {
+        "ru": "Мы купим новую машину.",
+        "pt": "Nós vamos comprar um carro novo."
+      },
+      {
+        "ru": "Завтра у меня будет время.",
+        "pt": "Amanhã eu vou ter tempo."
+      }
+    ],
+    "gatilhos": [
+      "futuro",
+      "amanha",
+      "vou",
+      "буду",
+      "vou ter",
+      "terei",
+      "teremos"
+    ]
+  },
+  {
+    "id": "movimento",
+    "titulo": "Verbos de movimento: идти × ходить, ехать × ездить",
+    "nivel": "A1",
+    "ordem": 23,
+    "requer": [
+      "acusativo",
+      "preposicional"
+    ],
+    "resumo": "O russo distingue ir a pé (идти/ходить) de ir de transporte (ехать/ездить), e o movimento numa direção, agora (идти, ехать), do movimento habitual ou de ida e volta (ходить, ездить).",
+    "explicacao": "A pé: идти (unidirecional: agora, a caminho) e ходить (multidirecional: hábito, ida e volta, ir em geral). De transporte: ехать (agora, a caminho) e ездить (hábito, ida e volta). Conjugação: идти → иду, идёшь, идёт, идём, идёте, идут (passado шёл, шла, шли); ходить → хожу, ходишь, ходит, ходим, ходите, ходят; ехать → еду, едешь, едет, едем, едете, едут; ездить → езжу, ездишь, ездит, ездим, ездите, ездят. Direção: в/на + acusativo (Я иду в магазин); meio de transporte: на + preposicional (на автобусе, на метро, на поезде). Вчера я ходил в кино = ontem fui ao cinema (fui e voltei). Os perfectivos пойти e поехать significam 'ir, partir para' e servem para planos: Завтра я поеду в Москву.",
+    "pontos_chave": [
+      "A pé: идти/ходить. De transporte: ехать/ездить.",
+      "идти/ехать = agora, numa direção.",
+      "ходить/ездить = hábito, ida e volta, em geral.",
+      "Я ходил в кино = fui (e voltei).",
+      "пойти/поехать = partir, para planos no futuro."
+    ],
+    "erros_comuns": [
+      "Usar идти para viagens de transporte: 'Я иду в Москву' dá a ideia de ir a pé; o normal é Я еду в Москву.",
+      "Usar идти para hábito: 'Я иду в школу каждый день' está errado; o certo é Я хожу в школу каждый день.",
+      "Usar ходить para agora: 'Я сейчас хожу в магазин' está errado; o certo é Я сейчас иду в магазин."
+    ],
+    "exemplos": [
+      {
+        "ru": "Сейчас я иду в магазин.",
+        "pt": "Agora estou indo à loja (a pé)."
+      },
+      {
+        "ru": "Каждый день я хожу на работу.",
+        "pt": "Todo dia eu vou ao trabalho (a pé)."
+      },
+      {
+        "ru": "Завтра мы поедем в Москву на поезде.",
+        "pt": "Amanhã vamos a Moscou de trem."
+      },
+      {
+        "ru": "Ты часто ездишь на метро?",
+        "pt": "Você anda de metrô com frequência?"
+      }
+    ],
+    "gatilhos": [
+      "movimento",
+      "a pe",
+      "de transporte",
+      "идти",
+      "ходить",
+      "ехать",
+      "ездить",
+      "иду",
+      "хожу",
+      "еду",
+      "езжу",
+      "пойти",
+      "поехать",
+      "пойдём",
+      "поедем"
+    ]
+  },
+  {
+    "id": "numerais",
+    "titulo": "Números e o caso depois deles",
+    "nivel": "A1",
+    "ordem": 24,
+    "requer": [
+      "genitivo",
+      "plural"
+    ],
+    "resumo": "Depois de 1 usa-se o nominativo; depois de 2, 3 e 4, o genitivo singular; depois de 5 a 20, o genitivo plural: одна книга, две книги, пять книг.",
+    "explicacao": "De 1 a 10: один, два, три, четыре, пять, шесть, семь, восемь, девять, десять. 1 concorda com o gênero: один брат, одна сестра, одно окно. 2 tem forma feminina: два брата, две книги. Depois de 2, 3 e 4: genitivo singular (два брата, три книги, четыре окна). Depois de 5 a 20: genitivo plural (пять братьев, десять книг, двадцать окон). Nos números maiores manda o último dígito: 21 segue 1 (двадцать одна книга), 22 segue 2 (двадцать две книги), 25 segue 5 (двадцать пять книг). Exceção: 11 a 14 pedem genitivo plural (одиннадцать книг, двенадцать книг). Idade e anos: 1 год, 2 a 4 года, 5 ou mais лет (мне двадцать один год, мне двадцать два года, мне двадцать пять лет). O genitivo plural tem muitas formas (книг, братьев, окон, рублей; e depois de números, пять человек): consulte a tabela da palavra. Сколько? = quanto(s)?",
+    "pontos_chave": [
+      "1 → nominativo e concorda: один/одна/одно.",
+      "2, 3, 4 → genitivo singular: два брата, две книги.",
+      "O 2 tem duas formas: два com masculino e neutro (два брата, два окна) e две com feminino (две книги, две сестры).",
+      "5 a 20 → genitivo plural: пять книг.",
+      "Manda o último dígito (21, 22, 25), exceto 11 a 14.",
+      "Idade: 1 год, 2–4 года, 5+ лет.",
+      "Com 2, 3 e 4 o substantivo vai para o genitivo singular, mas o adjetivo vai para o genitivo PLURAL: два новых стола, три больших дома, четыре красивых окна. Com substantivo feminino, o adjetivo também pode ficar no nominativo plural: две новые книги."
+    ],
+    "erros_comuns": [
+      "'два книги' está errado porque книга é feminina, e com feminino o 2 é две: o certo é две книги (книги já é o genitivo singular certo).",
+      "'пять книги' está errado; o certo é пять книг.",
+      "'мне 25 года' está errado; o certo é мне 25 лет.",
+      "'два брат' está errado; o certo é два брата.",
+      "'два новые стола' está errado; o certo é два новых стола."
+    ],
+    "exemplos": [
+      {
+        "ru": "У меня два брата и одна сестра.",
+        "pt": "Eu tenho dois irmãos e uma irmã."
+      },
+      {
+        "ru": "Это стоит пять рублей.",
+        "pt": "Isto custa cinco rublos."
+      },
+      {
+        "ru": "Мне двадцать пять лет.",
+        "pt": "Eu tenho vinte e cinco anos."
+      },
+      {
+        "ru": "Сколько у тебя книг?",
+        "pt": "Quantos livros você tem?"
+      },
+      {
+        "ru": "В комнате два новых стола.",
+        "pt": "Na sala há duas mesas novas."
+      }
+    ],
+    "gatilhos": [
+      "numero*",
+      "numera*",
+      "contar",
+      "quantos",
+      "quantas",
+      "два",
+      "две",
+      "три",
+      "четыре",
+      "пять",
+      "года",
+      "лет"
+    ]
+  },
+  {
+    "id": "tempo",
+    "titulo": "Dias da semana e horas: в понедельник, в три часа",
+    "nivel": "A1",
+    "requer": [
+      "acusativo",
+      "numerais"
+    ],
+    "resumo": "Dias da semana com в + acusativo (в понедельник, в среду) e horas com в + número (в три часа).",
+    "explicacao": "Os dias da semana são: понедельник (segunda), вторник (terça), среда (quarta), четверг (quinta), пятница (sexta), суббота (sábado), воскресенье (domingo); escrevem-se com letra minúscula. Para dizer 'na segunda', use в + acusativo: в понедельник, в среду, в пятницу, в субботу (no feminino -а vira -у); antes de вторник diga во: во вторник. Para perguntar as horas: Который час? ou Сколько времени? A resposta segue a regra dos números: час (1), два/три/четыре часа, пять часов. 'Às três horas' = в три часа. Partes do dia, sem preposição: утром (de manhã), днём (de tarde), вечером (à noite), ночью (de madrugada).",
+    "pontos_chave": [
+      "в + acusativo: в понедельник, в среду, в субботу, в воскресенье; во вторник.",
+      "Dias da semana com minúscula: понедельник, не Понедельник.",
+      "1 час, 2–4 часа, 5 ou mais часов: в два часа, в пять часов.",
+      "утром, днём, вечером, ночью = de manhã, de tarde, à noite, de madrugada (sem preposição).",
+      "Который час? / Сколько времени? = Que horas são?",
+      "Semana usa на + preposicional: на этой неделе (nesta semana), на следующей неделе (na semana que vem), на прошлой неделе (na semana passada). Mês e ano usam в: в следующем месяце, в прошлом году."
+    ],
+    "erros_comuns": [
+      "'В среда' está errado; o certo é в среду (acusativo).",
+      "'В пять часа' está errado; o certo é в пять часов.",
+      "'В утро' está errado; o certo é утром.",
+      "'в следующая неделя' está errado; o certo é на следующей неделе."
+    ],
+    "exemplos": [
+      {
+        "ru": "В субботу я отдыхаю.",
+        "pt": "No sábado eu descanso."
+      },
+      {
+        "ru": "Урок в среду в шесть часов.",
+        "pt": "A aula é na quarta, às seis horas."
+      },
+      {
+        "ru": "Сейчас три часа.",
+        "pt": "Agora são três horas."
+      },
+      {
+        "ru": "Вечером я читаю.",
+        "pt": "À noite eu leio."
+      },
+      {
+        "ru": "Во вторник я работаю.",
+        "pt": "Na terça eu trabalho."
+      }
+    ],
+    "gatilhos": [
+      "dias da semana",
+      "dia da semana",
+      "semana",
+      "terca",
+      "quarta",
+      "quinta",
+      "sexta",
+      "sabado",
+      "domingo",
+      "hora",
+      "horas",
+      "horario",
+      "de manha",
+      "a noite",
+      "понедельник",
+      "вторник",
+      "среда",
+      "среду",
+      "четверг",
+      "пятница",
+      "пятницу",
+      "суббота",
+      "субботу",
+      "воскресенье",
+      "час",
+      "часа",
+      "часов",
+      "утром",
+      "вечером",
+      "semana que vem",
+      "proxima semana",
+      "próxima semana",
+      "semana passada",
+      "неделе"
+    ],
+    "ordem": 25
+  },
+  {
+    "id": "imperativo",
+    "titulo": "Imperativo: читай, говорите, скажите",
+    "nivel": "A2",
+    "requer": [
+      "aspecto"
+    ],
+    "resumo": "O imperativo para pedidos e ordens: читай/читайте, говори/говорите, скажи/скажите. O -те deixa formal ou plural.",
+    "explicacao": "Para formar o imperativo, pegue a forma они do verbo e tire a terminação: чита-ют → читай; говор-ят → говори; скаж-ут → скажи; пиш-ут → пиши. Se o que sobra termina em vogal, acrescente -й (читай, делай); se termina em consoante, normalmente -и (говори, скажи, пиши). Para falar com вы (uma pessoa de forma educada, ou várias pessoas), acrescente -те: читайте, говорите, скажите. Nos pedidos, use пожалуйста. Para pedir uma ação concreta, única, usa-se muito o perfectivo (Скажите, Дайте); para convites e instruções gerais, o imperfectivo (Садитесь, Читайте).",
+    "pontos_chave": [
+      "Vogal + -й: читать → читай(те), делать → делай(те).",
+      "Consoante + -и: говорить → говори(те), сказать → скажи(те), писать → пиши(те).",
+      "-те = forma educada ou plural: Скажите, пожалуйста!",
+      "Verbos com -ся: занимайся, учись (depois de vogal fica -сь: занимайтесь).",
+      "Irregulares comuns: дать → дай(те), есть → ешь(те), пить → пей(те).",
+      "'Vamos (fazer algo)!', como convite: давай (com ты) ou давайте (com вы) + o verbo perfectivo na forma de мы (Давай поговорим! Давайте начнём.) ou + o infinitivo imperfectivo, para uma atividade (Давай играть в шахматы!). Com verbos de movimento, o verbo sozinho já é o convite: Пойдём в парк! (vamos, a pé), Поедем на море! (vamos, de transporte)."
+    ],
+    "erros_comuns": [
+      "Usar o infinitivo como pedido: 'Говорить медленно, пожалуйста' soa como um aviso; o certo é Говорите медленно, пожалуйста.",
+      "Esquecer o -те com quem você trata por вы: a um desconhecido diga Скажите, não Скажи.",
+      "'Читаи' está errado; depois de vogal é -й: Читай.",
+      "'Давай пойти в парк' está errado: com verbo perfectivo, давай pede a forma de мы, e não o infinitivo → Давай пойдём в парк, ou só Пойдём в парк!"
+    ],
+    "exemplos": [
+      {
+        "ru": "Скажите, пожалуйста, где метро?",
+        "pt": "Por favor, onde fica o metrô?"
+      },
+      {
+        "ru": "Говорите медленно, пожалуйста.",
+        "pt": "Fale devagar, por favor."
+      },
+      {
+        "ru": "Читай эту книгу!",
+        "pt": "Leia este livro!"
+      },
+      {
+        "ru": "Дайте, пожалуйста, кофе.",
+        "pt": "Me dê um café, por favor."
+      },
+      {
+        "ru": "Пиши мне!",
+        "pt": "Me escreva!"
+      },
+      {
+        "ru": "Давай пойдём гулять!",
+        "pt": "Vamos passear!"
+      }
+    ],
+    "gatilhos": [
+      "imperativ*",
+      "pedido*",
+      "ordens",
+      "dar ordem",
+      "скажите",
+      "говорите",
+      "читай",
+      "дайте",
+      "convite",
+      "convidar",
+      "давай",
+      "давайте",
+      "пойдём"
+    ],
+    "ordem": 26
+  },
+  {
+    "id": "comparativo",
+    "titulo": "Comparativo: больше, лучше, интереснее",
+    "nivel": "A2",
+    "requer": [
+      "adjetivos",
+      "genitivo"
+    ],
+    "resumo": "Para comparar: o comparativo em -ее (интереснее, быстрее), os irregulares (больше, лучше, хуже...) e o superlativo com самый.",
+    "explicacao": "O comparativo mais comum se forma com -ее: интересный → интереснее (mais interessante), быстрый → быстрее (mais rápido), тёплый → теплее (mais quente). Ele não muda com o gênero nem com o número: Эта книга интереснее. Vários comparativos muito usados são irregulares: большой → больше, маленький → меньше, хороший → лучше, плохой → хуже, дорогой → дороже, дешёвый → дешевле, старый → старше (para pessoas), молодой → моложе. Para dizer 'do que', use чем + nominativo (старше, чем я) ou só o genitivo, sem чем (старше меня). O superlativo simples é самый + adjetivo: самый интересный (o mais interessante).",
+    "pontos_chave": [
+      "Regular com -ее: интересный → интереснее, быстрый → быстрее, тёплый → теплее.",
+      "Irregulares: больше, меньше, лучше, хуже, дороже, дешевле, старше, моложе.",
+      "O comparativo não muda: он старше, она старше, они старше.",
+      "'do que' = чем + nominativo (старше, чем я) ou genitivo sem чем (старше меня).",
+      "Superlativo: самый + adjetivo, que concorda: самый большой город, самая интересная книга.",
+      "Mais irregulares: высокий → выше, низкий → ниже, близкий → ближе, далёкий → дальше, короткий → короче, простой → проще, тихий → тише, громкий → громче."
+    ],
+    "erros_comuns": [
+      "'Более лучше' está errado; лучше já quer dizer 'melhor': Это лучше.",
+      "'Он старше, чем меня' está errado; o certo é старше, чем я ou старше меня.",
+      "Fazer o comparativo concordar: 'Эта книга интереснея' está errado; o certo é интереснее.",
+      "Nunca junte более com um comparativo que já está pronto (as formas em -ее, e лучше, хуже, больше, меньше, дороже, дешевле...): 'более дороже' está errado → дороже, ou более дорогой.",
+      "'Он высокий, чем я' está errado: com чем (do que) o adjetivo vai para o comparativo → Он выше, чем я. O mesmo com -ее: 'Москва холодная, чем Рио' → Москва холоднее, чем Рио."
+    ],
+    "exemplos": [
+      {
+        "ru": "Эта книга интереснее.",
+        "pt": "Este livro é mais interessante."
+      },
+      {
+        "ru": "Мой брат старше меня.",
+        "pt": "Meu irmão é mais velho que eu."
+      },
+      {
+        "ru": "Чай дешевле, чем кофе.",
+        "pt": "O chá é mais barato que o café."
+      },
+      {
+        "ru": "Сегодня лучше, чем вчера.",
+        "pt": "Hoje está melhor do que ontem."
+      },
+      {
+        "ru": "Это самый большой город.",
+        "pt": "Esta é a maior cidade."
+      },
+      {
+        "ru": "Мой брат выше, чем я.",
+        "pt": "Meu irmão é mais alto do que eu."
+      }
+    ],
+    "gatilhos": [
+      "comparativ*",
+      "comparar",
+      "compara*",
+      "superlativ*",
+      "mais do que",
+      "mais que",
+      "melhor",
+      "pior",
+      "maior",
+      "menor",
+      "лучше",
+      "хуже",
+      "больше",
+      "меньше",
+      "самый",
+      "чем"
+    ],
+    "ordem": 27
+  }
+]
